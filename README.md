@@ -13,4 +13,4 @@ Start from pretraining, work forward.
 
 ## License
 
-Apache-2.0. Covers the code, not the weights or data.
+Apache-2.0.
